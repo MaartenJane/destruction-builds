@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Destruction – Testfassung</title>
+<style>
+:root{--grund:#14201f;--feld:#1c2c2a;--linie:#35504c;--text:#e9e4d6;--leise:#a9b5ae;--warn:#f0a52e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--grund);color:var(--text);font:17px/1.55 "Segoe UI",system-ui,sans-serif}
+.titel{height:min(44vw,340px);background:url(titel.jpg) center/cover}
+main{max-width:760px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:40px;line-height:1.1;margin:0 0 6px}
+h2{font-size:21px;margin:34px 0 8px}
+p{margin:0 0 12px}
+.stand{color:var(--leise);margin-bottom:22px}
+.laden{display:inline-block;background:var(--warn);color:#1a1405;font-weight:700;font-size:19px;padding:14px 26px;border-radius:4px;text-decoration:none}
+.laden:hover,.laden:focus-visible{background:#ffc05c}
+a{color:var(--warn)}
+ol,ul{margin:0;padding-left:24px}li{margin-bottom:7px}
+table{border-collapse:collapse;width:100%}
+td{padding:7px 10px 7px 0;border-bottom:1px solid var(--linie);vertical-align:top}
+td:first-child{white-space:nowrap;font-weight:600;padding-right:22px}
+.hinweis{background:var(--feld);border:1px solid var(--linie);border-radius:4px;padding:14px 18px}
+.hinweis p:last-child{margin:0}
+.sprache{float:right;display:flex;gap:6px}
+.sprache button{background:none;border:1px solid var(--linie);color:var(--text);padding:6px 12px;border-radius:4px;font:inherit;font-size:15px;cursor:pointer}
+.sprache button[aria-pressed=true]{background:var(--linie)}
+code{font-family:Consolas,monospace;font-size:13px;overflow-wrap:anywhere;color:var(--leise)}
+</style>
+</head>
+<body>
+<div class="titel"></div>
+<main>
+<div class="sprache"><button data-l="de">Deutsch</button><button data-l="en">English</button></div>
+
+<section id="text-de" lang="de">
+<h1>Destruction</h1>
+<p class="stand">Testfassung 2026-12-23-22 für Windows</p>
+<p>Bestell Sofas, Waschmaschinen oder Autos in die Halle, bring Ladungen an, verkabel sie und zünde. Danach saugst du die Reste auf und presst sie.</p>
+<p><a class="laden" href="https://github.com/MaartenJane/destruction-builds/releases/latest/download/Destruction-Windows.zip">Herunterladen (1,8 GB)</a></p>
+<p>Mehr brauchst du nicht, auch kein Godot. Dieser Link führt immer zur neuesten Fassung.</p>
+
+<h2>So startest du</h2>
+<ol>
+<li>Zip herunterladen und mit Rechtsklick → „Alle extrahieren“ entpacken. Entpackt sind es 2,0 GB.</li>
+<li>Im neuen Ordner <b>Destruction.exe</b> doppelklicken. Alle Dateien müssen zusammenbleiben.</li>
+<li>Einmal deinen Namen eingeben. Er steht nur in deinen Rückmeldungen.</li>
+</ol>
+
+<h2>Warnung von Windows</h2>
+<div class="hinweis">
+<p>Windows meldet wahrscheinlich „Der Computer wurde durch Windows geschützt“ und nennt einen unbekannten Herausgeber. Das stimmt: Das Spiel ist nicht signiert, Windows kennt es nicht.</p>
+<p>Starte es nur, wenn du diesen Link direkt von Maarten hast. Dann geht es über „Weitere Informationen“ und „Trotzdem ausführen“. Schalte dafür nie deinen Virenschutz aus. Schlägt er an, starte das Spiel nicht und sag Maarten Bescheid.</p>
+</div>
+
+<h2>Dein PC</h2>
+<ul>
+<li>Windows 10 oder 11, 64 Bit</li>
+<li>Grafikkarte mit Vulkan, empfohlen ab RTX 3060. Schwächere Karten sind noch nicht getestet.</li>
+<li>16 GB Arbeitsspeicher, 6 GB freier Platz</li>
+</ul>
+<p>Startet das Spiel nicht oder bleibt das Bild schwarz, hilft meist ein neuer Grafiktreiber: <a href="https://www.nvidia.com/de-de/drivers/">NVIDIA</a>, <a href="https://www.amd.com/de/support/download/drivers.html">AMD</a>, <a href="https://www.intel.de/content/www/de/de/download-center/home.html">Intel</a>.</p>
+
+<h2>Steuerung</h2>
+<table>
+<tr><td>W A S D, Maus</td><td>gehen, umsehen (Umschalt: rennen)</td></tr>
+<tr><td>E</td><td>benutzen, öffnen, nehmen</td></tr>
+<tr><td>1–5, Mausrad</td><td>Gürtel: Ladungen, Kabel</td></tr>
+<tr><td>Linksklick</td><td>Ladung anbringen, Kabel einstecken</td></tr>
+<tr><td>Rechtsklick</td><td>wieder abnehmen</td></tr>
+<tr><td>H</td><td>alle Tasten anzeigen</td></tr>
+<tr><td>Esc</td><td>Pause, Lautstärke, Verkabeln leicht oder echt, beenden</td></tr>
+</table>
+<p style="margin-top:12px">Die Zettel im Kontrollraum führen dich durch die ersten drei Sprengungen.</p>
+
+<h2>Rückmeldung mit F1</h2>
+<ol>
+<li>Im Spiel jederzeit <b>F1</b> drücken, ein paar Worte schreiben, absenden. Ein Bildschirmfoto und das Protokoll kommen von selbst dazu.</li>
+<li>Alles landet auf deinem PC im Ordner <b>Dokumente\Destruction Feedback</b>. Das Spiel schickt nichts davon ins Internet.</li>
+<li>Wenn du fertig bist: Ordner als Zip packen und an Maarten schicken.</li>
+</ol>
+<p>Im Protokoll können deine Grafikkarte und dein Windows-Benutzername stehen.</p>
+</section>
+
+<section id="text-en" lang="en">
+<h1>Destruction</h1>
+<p class="stand">Test build 2026-12-23-22 for Windows</p>
+<p>Order sofas, washing machines or cars into the hall, attach charges, wire them up and fire. Then vacuum up what is left and press it.</p>
+<p><a class="laden" href="https://github.com/MaartenJane/destruction-builds/releases/latest/download/Destruction-Windows.zip">Download (1.8 GB)</a></p>
+<p>You need nothing else, not even Godot. This link always leads to the newest build.</p>
+
+<h2>How to start</h2>
+<ol>
+<li>Download the zip, right-click it and choose “Extract All”. Unpacked it takes 2.0 GB.</li>
+<li>Double-click <b>Destruction.exe</b> in the new folder. Keep all files together.</li>
+<li>Type your name once. It only appears in your feedback.</li>
+</ol>
+
+<h2>The Windows warning</h2>
+<div class="hinweis">
+<p>Windows will probably say “Windows protected your PC” and name an unknown publisher. That is correct: the game is not signed, so Windows does not know it.</p>
+<p>Only run it if you got this link directly from Maarten. In that case choose “More info” and “Run anyway”. Never turn off your virus protection for it. If that raises an alarm, do not run the game and tell Maarten.</p>
+</div>
+
+<h2>Your PC</h2>
+<ul>
+<li>Windows 10 or 11, 64-bit</li>
+<li>A graphics card with Vulkan, RTX 3060 or better recommended. Slower cards have not been tested yet.</li>
+<li>16 GB of memory, 6 GB of free space</li>
+</ul>
+<p>If the game does not start or the screen stays black, a new graphics driver usually helps: <a href="https://www.nvidia.com/en-us/drivers/">NVIDIA</a>, <a href="https://www.amd.com/en/support/download/drivers.html">AMD</a>, <a href="https://www.intel.com/content/www/us/en/download-center/home.html">Intel</a>.</p>
+
+<h2>Controls</h2>
+<table>
+<tr><td>W A S D, mouse</td><td>walk, look (Shift: run)</td></tr>
+<tr><td>E</td><td>use, open, pick up</td></tr>
+<tr><td>1–5, wheel</td><td>belt: charges, cable</td></tr>
+<tr><td>Left click</td><td>attach a charge, plug in a cable</td></tr>
+<tr><td>Right click</td><td>remove it again</td></tr>
+<tr><td>H</td><td>show all keys</td></tr>
+<tr><td>Esc</td><td>pause, volume, wiring options, quit</td></tr>
+</table>
+<p style="margin-top:12px">The sheets in the control room guide you through your first three blasts.</p>
+
+<h2>Feedback with F1</h2>
+<ol>
+<li>Press <b>F1</b> at any time, write a few words and send. A screenshot and the log are added for you.</li>
+<li>Everything is saved on your PC in <b>Documents\Destruction Feedback</b>. The game sends none of it over the internet.</li>
+<li>When you are done, zip that folder and send it to Maarten.</li>
+</ol>
+<p>The log can contain your graphics card and your Windows user name.</p>
+</section>
+
+<!-- Platz für Feedbackfragen (Maarten 22.12.: später). Hier je Sprache ein Abschnitt „Was wir gerade wissen wollen“. -->
+
+<p style="margin-top:34px"><code>SHA-256 8e9d9d8e7d82a7ea838ebad7d332d72560efdce9d223e6ea049cee8b6e5a7fb2</code></p>
+</main>
+<script>
+const zeigen=l=>{for(const s of["de","en"])document.getElementById("text-"+s).hidden=s!==l;document.documentElement.lang=l;
+document.querySelectorAll(".sprache button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l))};
+document.querySelectorAll(".sprache button").forEach(b=>b.onclick=()=>zeigen(b.dataset.l));
+zeigen(location.hash==="#en"||!(navigator.language||"").startsWith("de")&&location.hash!=="#de"?"en":"de");
+</script>
+</body>
+</html>

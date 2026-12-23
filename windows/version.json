@@ -1,0 +1,11 @@
+{
+    "build":  1,
+    "name":  "2026-12-23-22",
+    "app_min":  1,
+    "pck":  "spiel-1.pck",
+    "url":  "https://github.com/MaartenJane/destruction-builds/releases/download/build-1/spiel-1.pck",
+    "module":  "module-7de31ba70fdb.pck",
+    "module_url":  "https://github.com/MaartenJane/destruction-builds/releases/download/daten-7de31ba70fdb/module-7de31ba70fdb.pck",
+    "mb":  1757,
+    "zeit":  "2026-12-23T10:50:23"
+}
